@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; background-color: #f4f4f4; padding: 20px; }
+.container { display: flex; gap: 50px; }
+.products button { 
+    display: block; width: 150px; margin: 10px 0; padding: 10px;
+    background-color: #28a745; color: white; border: none; cursor: pointer;
+}
+.products button:hover { background-color: #218838; }
+.order-summary { 
+    background: white; border: 1px solid #ddd; padding: 20px; width: 300px; 
+}
+#order-list { list-style: none; padding: 0; }

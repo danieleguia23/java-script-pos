@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>POS System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Simple POS System</h1>
+    
+    <div class="container">
+        <div class="products">
+            <h3>Menu</h3>
+            <button onclick="addItem('Burger', 50)">Burger - ₱50</button>
+            <button onclick="addItem('Fries', 30)">Fries - ₱30</button>
+            <button onclick="addItem('Soda', 20)">Soda - ₱20</button>
+        </div>
+
+        <div class="order-summary">
+            <h3>Current Order</h3>
+            <ul id="order-list">
+                </ul>
+            <hr>
+            <p>Total: ₱<span id="total-price">0</span></p>
+            <button onclick="clearOrder()">Clear Order</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
